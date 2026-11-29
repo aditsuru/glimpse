@@ -37,7 +37,7 @@ const OAuth = ({
 					onClick={() => handleOAuth("github")}
 				>
 					<Image
-						src={"https://assets.aditsuru.com/icons/dark/github.svg"}
+						src="/icons/github.svg"
 						width={18}
 						height={18}
 						alt="Github icon"
@@ -52,7 +52,7 @@ const OAuth = ({
 					onClick={() => handleOAuth("google")}
 				>
 					<Image
-						src={"https://assets.aditsuru.com/icons/google.svg"}
+						src="/icons/google.svg"
 						width={18}
 						height={18}
 						alt="Google icon"
