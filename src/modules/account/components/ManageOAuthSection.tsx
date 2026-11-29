@@ -13,12 +13,12 @@ const AVAILABLE_PROVIDERS = [
 	{
 		id: "github",
 		name: "GitHub",
-		icon: "https://assets.aditsuru.com/icons/dark/github.svg",
+		icon: "/icons/github.svg",
 	},
 	{
 		id: "google",
 		name: "Google",
-		icon: "https://assets.aditsuru.com/icons/google.svg",
+		icon: "/icons/google.svg",
 	},
 ] as const;
 

@@ -23,7 +23,7 @@ const techStack: TechItem[] = [
 	},
 	{
 		label: "Next.js",
-		url: "dark/nextjs",
+		url: "nextjs",
 	},
 	{
 		label: "Tailwind CSS",
@@ -31,7 +31,7 @@ const techStack: TechItem[] = [
 	},
 	{
 		label: "shadcn/ui",
-		url: "dark/shadcn-ui",
+		url: "shadcn",
 	},
 	{
 		label: "TanStack",
@@ -39,15 +39,15 @@ const techStack: TechItem[] = [
 	},
 	{
 		label: "Motion",
-		url: "dark/motion",
+		url: "motion",
 	},
 	{
 		label: "Drizzle",
-		url: "dark/drizzle-orm",
+		url: "drizzle",
 	},
 	{
 		label: "Better-Auth",
-		url: "dark/better-auth",
+		url: "better-auth",
 	},
 	{
 		label: "Neon",
@@ -64,7 +64,7 @@ const techStack: TechItem[] = [
 	},
 	{
 		label: "Amazon S3",
-		url: "aws-s3",
+		url: "aws",
 	},
 	{
 		label: "Cloudflare R2",
@@ -87,7 +87,7 @@ export const TechStack = () => {
 							<TooltipTrigger
 								render={
 									<Image
-										src={`https://assets.aditsuru.com/icons/${item.url}.svg`}
+										src={`/icons/${item.url}.svg`}
 										width={38}
 										height={38}
 										alt={item.label}
@@ -113,7 +113,7 @@ export const TechStack = () => {
 				>
 					<Button variant="ghost" type="button" className="shrink-0">
 						<Image
-							src={"https://assets.aditsuru.com/icons/dark/github.svg"}
+							src="/icons/github.svg"
 							width={18}
 							height={18}
 							alt="Github icon"
